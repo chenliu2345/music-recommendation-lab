@@ -1,0 +1,49 @@
+# environment
+venv/
+.venv/
+env/
+ENV/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# Node.js 
+node_modules/
+
+# sys
+.DS_Store
+Thumbs.db
+
+# Local datasets (too large for GitHub)
+datasets/
+data/
+
+# API
+.env
+
+# Excel
+*.xls
+*.xlsx
+*.xlsm
+*.xlsb
+*.xltx
+*.xltm
+
+# spreadsheet
+*.csv
+*.tsv
+*.ods
+
+# Apple Numbers
+*.numbers
+
+# ZIP RAR
+*.zip
+*.rar
+*.7z
+
+
+*.mjs
